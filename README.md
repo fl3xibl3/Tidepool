@@ -1,2 +1,2 @@
 # Tidepool
-Generative flow-field art in a single HTML file. Thousands of particles drift through a shifting noise field; click to add whirlpools, swap palettes, and save your favorites as PNGs. No dependencies.
+Tidepool is a small creative-coding toy that turns a noise field into flowing, ink-like drawings. Thousands of particles trace the currents and leave translucent trails, and you can bend the flow in real time by dropping whirlpools with your mouse or finger. It comes with four color palettes, keyboard shortcuts, and one-click PNG export. It's one HTML file with no build step and no dependencies, so you can open it in any browser or host it free on GitHub Pages.
